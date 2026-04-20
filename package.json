@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Dashboard Analytics - Tableau de bord interactif avec visualisations temps réel D3.js, filtres dynamiques multi-dimensionnels et exports personnalisés",
   "author": "Sekouna KABA",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "private": true,
   "scripts": {
     "dev": "next dev",
